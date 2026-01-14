@@ -70,7 +70,7 @@ class VelocityVerletIntegrator(Integrator):
         """
         state = self._velocity_update(system,state,self.dt / 2)
         state = self._position_update(system,state,self.dt)
-        state = self._velocuty_update(system,state,self.dt / 2)
+        state = self._velocity_update(system,state,self.dt / 2)
         return state
 
 class LangevinIntegratorBase(Integrator):
